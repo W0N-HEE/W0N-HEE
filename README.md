@@ -16,7 +16,7 @@ F᥆ᥣᥣ᥆ᥕ ꧑ᥲιᥒ!!
 <table border="0" align="center" style="margin-bottom 20" style="margin-right 2">
     <tr align="center"></tr>
       <th>
-        <a href="https://xnpxo.atabook.org/">新book</a>　
+        <a href="https://c4nibaydoll.atabook.org/">新book</a>　
         <a href="https://github.com/dollachyreiss">main</a>　
       </th>
     </table>
